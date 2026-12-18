@@ -4,12 +4,11 @@
  "despar": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/despar/f3ff6587d1a24248a5ed66d49129b321Despar.png",
  "crai": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/craiextra/a039e8940dc54ac1aefe2f2799844a5aCrai_extra.png",
  "famila": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/famila/7bf6873769eb4e11aa624df167b507bbfamila.png",
- "sisa": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/quick/a840c7b948a947cc95b006dc9e0d1245QUICK.png",
+ "sisa": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/sisa/30c44b94b3294b9a86d59a2a1cf70170sisa.png",
  "ao": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/ao/ba0aeea53d524f18ad12eeb3e6c5c8c2A%26O.png",
  "bennet": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/bennet/09b202faabc04612a60e0198a60e8acbbennet.png",
  "iperal": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/iperal/8c9b89c1c15747d78f0ebd0677eba54eiperal.png",
  "galassia": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/galassia/05db83aba98b4ae5bbb2c67bb3ae3a3dProgetto%20senza%20titolo.png",
- "gulliver": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/gulliver/6fac24c7321546d0833187e452379538Gulliver.png",
  "prestofresco": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/prestofresco/c980d6a2cf914896bc5f1a931413696aprestofresco.png",
  "carrefour": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/carrefourmarket/f1a9692d8dc747c1842a5e211c6b2e90Carrefour-market.png",
  "mercato": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/mercato/7ac862e663ad4c2b94d0bd2f2ba1d8a4mercato.png",
@@ -19,5 +18,6 @@
  "aldi": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/aldi/3ea24d7b3c0d46389329e04b9fdaa2b0Progetto%20senza%20titolo%20(2).png",
  "md": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/md/c167711d94e4497bbaf7ea5ae3b4c12bMD_Italia_Logo.jpg",
  "eurospin": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/eurospin/0c69cae050654a7fb708985dbd826363eurospin.png",
- "lidl": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/lidl/7f4c6e201b684f48bd542b2f5ceb8ed9LIDL.png"
+ "lidl": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/lidl/7f4c6e201b684f48bd542b2f5ceb8ed9LIDL.png",
+ "esselunga": "https://volantinoggi.promomediaeng.it/api/Resources/Signboard/esselunga/399f71a1821142fb94a0767dbabbd664esselunga.png"
 }
